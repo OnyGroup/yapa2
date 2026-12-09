@@ -11,6 +11,6 @@
   "license": "BSD-3-Clause",
   "type": "commonjs",
   "dependencies": {
-    "ctrf": "0.0.12"
+    "ctrf": "0.6.0"
   }
 }
